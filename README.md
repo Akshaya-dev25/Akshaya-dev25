@@ -47,7 +47,7 @@ A full-stack MERN application that helps researchers upload, visualize, and disc
 
 ---
 
-### 🤝 Connect With Me
+### Connect With Me
 
 - LinkedIn: [https://www.linkedin.com/in/akshaya-srinivasan-173a99327]
 - GitHub: [@Akshaya-dev25](https://github.com/Akshaya-dev25)
