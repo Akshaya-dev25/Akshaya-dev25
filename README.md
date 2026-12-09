@@ -24,7 +24,17 @@ I enjoy developing web applications, learning new technologies, and improving my
 
 ### Featured Projects
 
-*More details coming soon.*
+### [ClimaHub – Climate Research Data Platform](https://github.com/Akshaya-dev25/climahub)
+
+A full-stack MERN application that helps researchers upload, visualize, and discuss climate and environmental datasets.
+
+**Highlights:**
+- CSV dataset upload and processing
+- Interactive charts and automated statistics
+- JWT-based authentication
+- Dataset search and discussion features
+
+**Tech:** React, Vite, Node.js, Express, MongoDB, Recharts
 
 ---
 
